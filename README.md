@@ -47,3 +47,7 @@ flyindia.lab (Root Domain)
 ## 📚 Step-by-Step Lab Documentation
 
 ### 🖥️ Step 1: [Installing Windows Server 2022](<docs/Step 1: Installing Windows Server 2022.md>)
+
+### 🖥️ Step 2: [Initial Server Configuration and First Login](<docs/STEP 2-Initial Server Configuration and First Login.md>)
+
+
