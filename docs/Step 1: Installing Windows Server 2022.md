@@ -1,4 +1,4 @@
-# Step 1: Installing Windows Server 2022 (`DC01-IAM`)a
+# Step 1: Installing Windows Server 2022 (`DC01-IAM`)
 
 In this step, you prepare the virtual machine in Oracle VirtualBox and install **Windows Server 2022 Standard (Desktop Experience)** from the ISO file. This establishes the base operating system for your **`flyindia.lab`** Active Directory IAM lab.
 
