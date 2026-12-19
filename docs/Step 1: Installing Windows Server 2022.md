@@ -41,6 +41,5 @@ In this step, you prepare the virtual machine in Oracle VirtualBox and install *
 
 ## Navigation
 
-- **Next:** [Step 2: Initial Server Configuration & Hostname](docs
-/Step 1: Installing Windows Server 2022.md)
+- **Next:** [STEP 2-Initial Server Configuration and First Login](<docs/STEP 2-Initial Server Configuration and First Login.md>)
 - **Back to Repo:** [README.md](../README.md)
