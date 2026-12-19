@@ -1,38 +1,44 @@
-# Active Directory IAM Home Lab
+# 🛡️ Enterprise Active Directory & IAM Home Lab (`flyindia.lab`)
 
-A hands-on **Active Directory (AD) Domain Controller** lab built from scratch using **Windows Server 2022** on **Oracle VirtualBox**. The goal of this project is to simulate enterprise **Identity and Access Management (IAM)** workflows—including directory structuring, Role-Based Access Control (RBAC), least-privilege separation, and identity lifecycle management (Joiner-Mover-Leaver).
+![Windows Server 2022](https://img.shields.io/badge/OS-Windows%20Server%202022-0078D6?logo=windows&logoColor=white)
+![Oracle VirtualBox](https://img.shields.io/badge/Hypervisor-VirtualBox-183A61?logo=virtualbox&logoColor=white)
+![Domain](https://img.shields.io/badge/Domain-flyindia.lab-2EA44F)
+![Focus](https://img.shields.io/badge/Focus-IAM%20%7C%20RBAC%20%7C%20AD%20DS-orange)
 
----
-
-## Lab Objectives
-* Deploy and configure a standalone Windows Server 2022 Domain Controller (`DC01-IAM`).
-* Configure static IPv4 addressing and local DNS for reliable Kerberos/AD resolution.
-* Build an IAM-focused Organizational Unit (OU) hierarchy instead of relying on default containers.
-* Implement **RBAC** using Global Security Groups to separate standard and privileged access.
-* Practice user provisioning, group membership management, and post-promotion validation.
+A hands-on **Active Directory (AD) Domain Controller** lab built from scratch to simulate real-world **Identity and Access Management (IAM)** operations. Rather than relying on default containers or direct user permissions, this lab implements a clean **Organizational Unit (OU) hierarchy**, **Role-Based Access Control (RBAC)** using Global Security Groups, and **least-privilege separation** between standard and privileged identities.
 
 ---
 
-## Environment & Prerequisites
+## 🎯 Project Goals & IAM Skills Demonstrated
+- **Infrastructure Deployment:** Built and promoted a standalone Windows Server 2022 Domain Controller (`DC01-IAM`).
+- **Network & DNS Hardening:** Configured static IPv4 addressing and self-referencing DNS to support reliable Kerberos and AD resolution.
+- **Directory Architecture:** Designed a scalable, IAM-focused OU structure instead of dumping objects into default `Users` / `Computers` containers.
+- **RBAC & Least Privilege:** Implemented group-based access control using Global Security Groups (`FLYINDIA-Users-Standard`, `FLYINDIA-Admins`, `FLYINDIA-PAM-Operators`).
+- **Identity Lifecycle Foundations:** Created separated standard (`flyindia.user1`) and privileged (`flyindia.admin1`) accounts to mirror enterprise Joiner-Mover-Leaver (JML) and PAM practices.
+- **Health Validation:** Verified `AD DS`, `DNS` Forward Lookup Zones, and `SYSVOL`/`NETLOGON` replication folders.
+
+---
+
+## 🖥️ Lab Environment
 | Component | Specification |
 | :--- | :--- |
+| **Host Machine** | Windows 11 |
 | **Hypervisor** | Oracle VirtualBox |
-| **Host OS** | Windows 11 |
-| **Server OS** | Windows Server 2022 Standard (Desktop Experience) |
+| **Guest OS** | Windows Server 2022 Standard (Desktop Experience) |
 | **Server Hostname** | `DC01-IAM` |
-| **Domain / Forest** | `flyindia.lab` (NetBIOS: `FLYINDIA`) |
-| **Network Config** | Static IPv4 with self-referencing DNS |
+| **Forest / Root Domain** | `flyindia.lab` (NetBIOS: `FLYINDIA`) |
+| **Functional Level** | Windows Server 2016 (Forest & Domain) |
+| **Networking** | Static IPv4 + Self-Referencing DNS |
 
 ---
 
-## Architecture Overview
-
+## 🏗️ Directory Architecture (`flyindia.lab`)
 ```text
-flyindia.lab (Domain)
-├── FLYINDIA-Users               # Standard user identities (e.g., flyindia.user1)
+flyindia.lab (Root Domain)
+├── FLYINDIA-Users               # Standard human identities (e.g., flyindia.user1)
 ├── FLYINDIA-Groups              # RBAC Global Security Groups
-│   ├── FLYINDIA-Users-Standard
-│   ├── FLYINDIA-Admins
-│   └── FLYINDIA-PAM-Operators
-├── FLYINDIA-Service-Accounts    # Non-human / service identities
-└── FLYINDIA-Privileged          # Privileged admin accounts (e.g., flyindia.admin1)
+│   ├── FLYINDIA-Users-Standard  # Baseline access for standard employees
+│   ├── FLYINDIA-Admins          # Privileged directory administrators
+│   └── FLYINDIA-PAM-Operators   # Privileged Access Management support tier
+├── FLYINDIA-Service-Accounts    # Non-human / application service identities
+└── FLYINDIA-Privileged          # Dedicated Tier-0 / admin accounts (e.g., flyindia.admin1)
