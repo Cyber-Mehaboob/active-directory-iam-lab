@@ -47,3 +47,5 @@ flyindia.lab (Root Domain)
 ## Navigation
 
 - **Next:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
+
+Step 1: Active Directory Installation](docs/active-directory-setup.md)
