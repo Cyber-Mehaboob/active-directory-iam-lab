@@ -29,5 +29,5 @@ After completing the Windows Server 2022 installation in Step 1, perform initial
 ## Navigation
 
 - **Previous:** [Step 1: Installing Windows Server 2022](01-windows-server-2022-install.md)
-- **Next:** [Step 3: Network Configuration (Static IP & DNS)](03-network-static-ip-dns.md)
+- **Next:** [STEP 3: Network Configuration (Static IP & DNS)](<docs/STEP 3: Network Configuration (Static IP & DNS)>)
 - **Back to Repo:** [README.md](../README.md)
