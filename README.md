@@ -42,3 +42,4 @@ flyindia.lab (Root Domain)
 │   └── FLYINDIA-PAM-Operators   # Privileged Access Management support tier
 ├── FLYINDIA-Service-Accounts    # Non-human / application service identities
 └── FLYINDIA-Privileged          # Dedicated Tier-0 / admin accounts (e.g., flyindia.admin1)
+```
