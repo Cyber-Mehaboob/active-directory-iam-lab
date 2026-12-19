@@ -44,8 +44,6 @@ flyindia.lab (Root Domain)
 └── FLYINDIA-Privileged          # Dedicated Tier-0 / admin accounts (e.g., flyindia.admin1)
 ```
 
-## Navigation
+## 📚 Step-by-Step Lab Documentation
 
-- **Next:** [Step 01: windows-server-2022-install.md](docs/Step 1: Installing Windows Server 2022.md)
-
-**Next:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
+### 🖥️ Step 1: [Installing Windows Server 2022](<docs/Step 1: Installing Windows Server 2022.md>)
