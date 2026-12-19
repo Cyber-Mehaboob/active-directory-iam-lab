@@ -46,6 +46,6 @@ flyindia.lab (Root Domain)
 
 ## Navigation
 
-- **Next:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
+- **Next:** [Step 01: -windows-server-2022-install.md](docs/01-windows-server-2022-install.md)
 
 Step 1: Active Directory Installation](docs/active-directory-setup.md)
