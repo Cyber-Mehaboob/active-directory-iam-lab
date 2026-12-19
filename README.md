@@ -48,3 +48,4 @@ flyindia.lab (Root Domain)
 
 - **Next:** [Step 01: windows-server-2022-install.md](docs/Step 1: Installing Windows Server 2022.md)
 
+**Next:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
