@@ -4,14 +4,6 @@ Before promoting **`DC01-IAM`** to an Active Directory Domain Controller for **`
 
 ---
 
-## Prerequisites
-
-- **VM:** `DC01-IAM` running Windows Server 2022 Standard (Desktop Experience)
-- **Completed:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
-- **VirtualBox Adapter:** Dedicated **Internal Network** (e.g., `LabNet`) or **Host-Only Adapter** recommended for isolated lab communication
-
----
-
 ## Recommended Lab IP Plan
 
 | Setting | Value (Example) | Notes |
