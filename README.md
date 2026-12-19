@@ -43,3 +43,7 @@ flyindia.lab (Root Domain)
 ├── FLYINDIA-Service-Accounts    # Non-human / application service identities
 └── FLYINDIA-Privileged          # Dedicated Tier-0 / admin accounts (e.g., flyindia.admin1)
 ```
+
+## Navigation
+
+- **Next:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
