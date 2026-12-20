@@ -53,7 +53,11 @@ Confirm the role is staged and ready for promotion:
 ![AD DS Role Installed](screenshots/03-ad-ds-role-installed.png)
 ```
 ---
-## Navigation
 
-### 🖥️ Step 3: [Network Configuration (Static IP & DNS)](<docs/STEP 3: Network Configuration (Static IP & DNS).md>)
-### 📚 Back to Repo: [README.md](../README.md)
+
+
+## 🧭 Navigation
+
+| ⬅️ Previous | 🏠 Home | ➡️ Next |
+| :--- | :---: | ---: |
+| [Step 3: Network Configuration](03-network-static-ip-dns.md) | [Main README](../README.md) | [Step 5: Promote to Domain Controller](05-promote-domain-controller.md) |
