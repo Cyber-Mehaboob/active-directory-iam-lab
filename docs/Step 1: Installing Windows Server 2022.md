@@ -41,5 +41,5 @@ In this step, you prepare the virtual machine in Oracle VirtualBox and install *
 
 ## Navigation
 
-- ###  Next : [Initial Server Configuration and First Login](<docs/STEP 2-Initial Server Configuration and First Login.md>)
+- ###  Next : [Initial Server Configuration and First Login](<STEP 2-Initial Server Configuration and First Login.md>)
 - **Back to Repo:** [README.md](../README.md)
