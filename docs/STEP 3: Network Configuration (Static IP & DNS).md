@@ -51,6 +51,5 @@ Before promoting **`DC01-IAM`** to an Active Directory Domain Controller for **`
 
 ## Navigation
 
-- **Previous:** [Step 2: Initial Server Configuration & Hostname](02-initial-server-config.md)
-- **Next:** [Step 4: Install Active Directory Domain Services (AD DS)](04-install-ad-ds.md)
-- **Back to Repo:** [README.md](../README.md)
+### 🖥️ Step 3: [Network Configuration (Static IP & DNS)](<docs/STEP 3: Network Configuration (Static IP & DNS).md>)
+### 📚 Back to Repo: [README.md](../README.md)
