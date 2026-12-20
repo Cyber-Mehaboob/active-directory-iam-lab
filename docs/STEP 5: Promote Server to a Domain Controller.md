@@ -74,4 +74,4 @@ Promoting the first Domain Controller establishes the **security boundary** (For
 
 | ⬅️ Previous | 🏠 Home | ➡️ Next |
 | :--- | :---: | ---: |
-| [Step 4: Install AD DS](</STEP-4 : Installing Active Directory Domain Services (AD DS).md>) | [Main README](../README.md) | [Step 6: Post-Promotion Validation](06-post-promotion-validation.md) |
+| [Step 4: Install AD DS](<docs/STEP-4 : Installing Active Directory Domain Services (AD DS).md>) | [Main README](../README.md) | [Step 6: Post-Promotion Validation](06-post-promotion-validation.md) |
