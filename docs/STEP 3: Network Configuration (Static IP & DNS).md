@@ -51,5 +51,5 @@ Before promoting **`DC01-IAM`** to an Active Directory Domain Controller for **`
 
 ## Navigation
 
-### 🖥️ Step 3: [Network Configuration (Static IP & DNS)](<docs/STEP 3: Network Configuration (Static IP & DNS).md>)
+### 🖥️ Step 4: [Network Configuration (Static IP & DNS)](</STEP-4 : Installing Active Directory Domain Services (AD DS).md>)
 ### 📚 Back to Repo: [README.md](../README.md)
