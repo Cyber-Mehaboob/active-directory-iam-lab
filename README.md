@@ -50,4 +50,16 @@ flyindia.lab (Root Domain)
 
 ### 🖥️ Step 2: [Initial Server Configuration and First Login](<docs/STEP 2-Initial Server Configuration and First Login.md>)
 
+### 🖥️ Step 3: [Network Configuration (Static IP & DNS)](<docs/STEP 3: Network Configuration (Static IP & DNS).md>)
+
+### 🖥️ Step 4: [Installing Active Directory Domain Services (AD DS)](<docs/STEP-4 : Installing Active Directory Domain Services (AD DS).md>)
+
+### 🖥️ Step 5: [Promote Server to a Domain Controller](<docs/STEP 5: Promote Server to a Domain Controller.md>)
+
+### 🖥️ Step 6: [Post-Promotion Validation](<docs/STEP 6: Post-Promotion Validation.md>)
+
+### 🖥️ Step 7: [IAM-Focused Active Directory Structure & RBAC](<docs/STEP 7: IAM-Focused Active Directory Structure & RBAC.md>)
+
+### 🖥️ Step 8: [Client Domain Join & RBAC Authentication Testing](<docs/STEP 8: Client Domain Join & RBAC Authentication Testing.md>)
+
 
