@@ -45,9 +45,15 @@ With **`DC01-IAM`** renamed and configured with a static IPv4 address and self-r
 
 Confirm the role is staged and ready for promotion:
 
-- [ ] **Server Manager Dashboard:** `AD DS` now appears in the left navigation pane.
-- [ ] **Notification Flag:** A yellow warning triangle appears next to the flag icon at the top of Server Manager displaying **Promote this server to a domain controller**.
-- [ ] **Screenshot Proof:** Capture the completed installation screen and save it as `screenshots/03-ad-ds-role-installed.png`.
+-  **Server Manager Dashboard:** `AD DS` now appears in the left navigation pane.
+-  **Notification Flag:** A yellow warning triangle appears next to the flag icon at the top of Server Manager displaying **Promote this server to a domain controller**.
+-  **Screenshot Proof:** Capture the completed installation screen and save it as `screenshots/03-ad-ds-role-installed.png`.
 
 ```markdown
 ![AD DS Role Installed](screenshots/03-ad-ds-role-installed.png)
+```
+---
+## Navigation
+
+### 🖥️ Step 3: [Network Configuration (Static IP & DNS)](<docs/STEP 3: Network Configuration (Static IP & DNS).md>)
+### 📚 Back to Repo: [README.md](../README.md)
