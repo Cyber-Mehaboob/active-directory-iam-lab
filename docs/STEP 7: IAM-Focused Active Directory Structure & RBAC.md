@@ -96,7 +96,7 @@ Never assign permissions directly to individual user accounts—always assign vi
 
 | ADUC OU Structure (`flyindia.lab`) | RBAC Group Membership (`FLYINDIA-Admins`) |
 | :---: | :---: |
-| ![ADUC OU Structure](../screenshots/05-aduc-ou-structure.png) | ![RBAC Group Membership](../screenshots/06-rbac-group-members.png) |
+| ![ADUC OU Structure](https://github.com/Cyber-Mehaboob/active-directory-iam-lab/blob/main/screenshots/Step-7%20OUs%20creation.png) | ![RBAC Group Membership](../screenshots/06-rbac-group-members.png) |
 
 ---
 
